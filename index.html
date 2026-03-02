@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница с селекторами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <section class="controls-section">
+
+            <div class="form-group">
+                <label class="form-label">Выпадающий список_1</label>
+                <div class="custom-select" id="select-1" data-value="">
+                    <div class="custom-select__trigger">
+                        <span class="custom-select__placeholder">Выберите параметр</span>
+                        <span class="custom-select__arrow"></span>
+                    </div>
+                    <div class="custom-select__options">
+                        <div class="custom-select__option" data-value="value_1">Параметр 1</div>
+                        <div class="custom-select__option" data-value="value_2">Параметр 2</div>
+                        <div class="custom-select__option" data-value="value_3">Параметр 3</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Выпадающий список_2</label>
+                <div class="custom-select" id="select-2" data-hide-flag-in-trigger="true">
+                    <div class="custom-select__trigger">
+                        <span class="custom-select__placeholder">Выберите параметр</span>
+                        <span class="custom-select__arrow"></span>
+                    </div>
+                    <div class="custom-select__options">
+                        <div class="custom-select__option" data-value="param_1">
+                            <span class="flag">
+                                <img src="images/twemoji_flag-russia.svg" alt="Russia">
+                            </span>
+                            <span class="text">Параметр 1</span>
+                        </div>
+                        <div class="custom-select__option" data-value="param_2">
+                            <span class="flag">
+                                <img src="images/twemoji_flag-brazil.svg" alt="Russia">
+                            </span>
+                            <span class="text">Параметр 2</span>
+                        </div>
+                        <div class="custom-select__option" data-value="param_3">
+                            <span class="flag">
+                                <img src="images/twemoji_flag-china.svg" alt="Russia">
+                            </span>
+                            <span class="text">Параметр 3</span>
+                        </div>
+                        <div class="custom-select__option" data-value="param_4">
+                            <span class="flag">
+                                <img src="images/twemoji_flag-argentina.svg" alt="Russia">
+                            </span>
+                            <span class="text">Параметр 4</span>
+                        </div>
+                        <div class="custom-select__option" data-value="param_5">
+                            <span class="flag">
+                                <img src="images/twemoji_flag-belarus.svg" alt="Russia">
+                            </span>
+                            <span class="text">Параметр 5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <article class="content">
+            <h1 id="page-title" class="content-title">Заголовок</h1>
+            <p class="content-text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean
+                massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam
+                felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+            </p>
+            <p class="content-text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean
+                massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam
+                felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+            </p>
+        </article>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
